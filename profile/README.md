@@ -5,27 +5,29 @@
   </picture>
 </p>
 
-<h3 align="center">A spherical 3D desktop, built around trust domains.</h3>
+<h3 align="center">The Linux desktop that shows what you can trust.</h3>
 
-Spheradian places you at the center of a 360° sphere. Windows are curved surfaces at their own depth, and every window carries a compositor-drawn border that shows which trust domain it belongs to. It is written in safe Rust, rendered with `wgpu`, and aimed at Linux and BSD.
+Spheradian is a desktop for Linux workstations, in development and written in safe Rust. Every window carries a badge drawn by the desktop, never by the application. The goal is one container per application, and a badge that says what really protects it.
 
-The name joins *sphere* with *radian*, after the steradian: the unit of solid angle, which measures how much of the sphere each window takes up.
+The name joins *sphere* with *radian*, after the steradian, the unit of solid angle.
+
+**[Website](https://spheradian.github.io/)** · **[Development progress](https://spheradian.github.io/progress/)**
 
 ## Projects
 
 | Repository | What it is |
 | --- | --- |
-| [**spheradian**](https://github.com/spheradian/spheradian) | The desktop itself: sphere, camera, curved windows, Mini-Globe overview, and the trust-domain security engine. |
-| [**files**](https://github.com/spheradian/files) | A spatial file manager concept: folders as a city, plus a 3D sector map. [Try the browser demo.](https://spheradian.github.io/files/) |
+| [**spheradian**](https://github.com/spheradian/spheradian) | The desktop and its Wayland compositor. |
+| [**spheradianos**](https://github.com/spheradian/spheradianos) | The Linux system that will start in it. |
+| [**files**](https://github.com/spheradian/files) | A concept for a file manager. |
 
 ## Status
 
-Spheradian is an **early prototype (v0.0.1)**. It runs as a regular window on your existing desktop and is not yet a security boundary. The path to a real Wayland compositor session is on the [roadmap](https://github.com/spheradian/spheradian#roadmap).
+Spheradian is an **early prototype**. It opens real applications, such as Firefox, in a window on your existing desktop. Nothing is isolated yet, so do not rely on the badges to protect anything.
 
 ## Get involved
 
-- **Website and demos:** https://spheradian.github.io/spheradian/
-- **Contributing:** start with the [contributing guide](https://github.com/spheradian/spheradian/blob/main/CONTRIBUTING.md). Platform reports, especially from BSD, non-Mesa drivers, and HiDPI setups, are very welcome.
-- **Security:** please report vulnerabilities privately as described in the [security policy](https://github.com/spheradian/spheradian/blob/main/SECURITY.md), never in public issues.
+- **Contributing:** start with the [contributing guide](https://github.com/spheradian/spheradian/blob/main/CONTRIBUTING.md).
+- **Security:** please report vulnerabilities privately, as described in the [security policy](https://github.com/spheradian/spheradian/blob/main/SECURITY.md), never in public issues.
 
 All projects are released under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Spheradian and SpheradianOS names and logos are not covered by the code licence.
